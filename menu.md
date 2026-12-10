@@ -24,6 +24,7 @@ Aqui reunimos pratos deliciosos criados pela equipe Nata Dev.
 - [Sopa de Abóbora com Legumes](sopas/sopa-de-abobora-com-legumes.md)
 - [Sopa de Ervilha com Batata](sopas/sopa-de-ervilha-com-batata.md)
 - [Sopa de Cenoura](sopas/sopa-de-cenoura.md)
+- [Canja de Galinha Rápida](sopas/sopa-canja-de-galinha-rapida.md)
 - [Lasanha de Frango](massas/lasanha-de-frango.md)
 - [Macarrão ao Molho Branco](massas/macarrao-ao-molho-branco.md)
 - [Nhoque de Batata](massas/nhoque-de-batata.md)
