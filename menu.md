@@ -19,6 +19,7 @@ Aqui reunimos pratos deliciosos criados pela equipe Nata Dev.
 - [Costela No Forno](carnes/costela-no-forno.md)
 - [Almôndegas ao Molho](carnes/almondegas-ao-molho.md)
 - [Bife Acebolado](carnes/bife-acebolado.md)
+- [Escondidinho de Carne Moída](carnes/escondidinho-de-carne-moida.md)
 - [Frango Xadrez](carnes/frango-xadrez.md)
 - [Sopa de Abóbora com Legumes](sopas/sopa-de-abobora-com-legumes.md)
 - [Sopa de Ervilha com Batata](sopas/sopa-de-ervilha-com-batata.md)
